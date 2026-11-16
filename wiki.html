@@ -57,6 +57,7 @@
                 <span class="char-tag">🔱 Zac</span>
                 <span class="char-tag">🛶 Cam</span>
                 <span class="char-tag">🌕 Evie</span>
+                <span class="char-tag">🔬 Lewis</span>
             </div>
         </section>
 
@@ -78,15 +79,47 @@
                     <tbody>
                         <tr><td>Ice to Water</td><td>Cleo, Charlotte, Mako</td><td><code>Down Key</code></td></tr>
                         <tr><td>Water to Ice</td><td>Emma, Charlotte, Mako</td><td><code>Up Key</code></td></tr>
+                        <tr><td>Ice to Air</td><td>Cleo, Charlotte, Mako</td><td><code>X Key</code></td></tr>
+                        <tr><td>Water to Air (Heat/Boil)</td><td>Rikki, Charlotte, Mako</td><td><code>Right Key</code></td></tr>
                         <tr><td>Water to Jelly</td><td>Bella</td><td><code>Up Key</code></td></tr>
-                        <tr><td>Fire / Heat</td><td>Rikki, Charlotte</td><td><code>Right Key</code></td></tr>
+                        <tr><td>Place Snow</td><td>Emma, Charlotte</td><td><code>Up Key</code></td></tr>
                         <tr><td>Thunderstorm</td><td>Ondina, Sirena</td><td><code>U Key</code></td></tr>
                         <tr><td>Invisibility</td><td>Mako Characters</td><td><code>R Key</code></td></tr>
-                        <tr><td>Levitate</td><td>Mako Characters</td><td><code>G Key</code></td></tr>
+                        <tr><td>Levitate Entities</td><td>Mako Characters</td><td><code>G Key</code></td></tr>
+                        <tr><td>Hydrokinesis</td><td>Cleo, Mako with Moon Ring</td><td><code>G Key</code></td></tr>
+                        <tr><td>Pull Items (Magnet)</td><td>Mako Characters</td><td><code>Left Key</code></td></tr>
                         <tr><td>Turn the Tide</td><td>Zac, Weilan</td><td><code>B Key</code></td></tr>
                         <tr><td>Speed Swim</td><td>All Mermaids</td><td>Hold <code>C</code> underwater</td></tr>
                     </tbody>
                 </table>
+            </div>
+        </section>
+
+        <!-- Mechanics & Commands -->
+        <section class="card hidden">
+            <div class="section-header">
+                <h2>🎮 Mechanics & In-Game Commands</h2>
+                <p>Essential game rules, commands, drying methods, and survival tips straight from the mod.</p>
+            </div>
+            <div class="grid-2">
+                <div class="feature-card">
+                    <h4>💬 Commands</h4>
+                    <ul style="padding-left: 18px; margin: 8px 0 0 0; line-height: 1.8; font-size: 0.92rem; color: var(--text-muted);">
+                        <li><code>/change_character</code> – Select your favorite character.</li>
+                        <li><code>/what_character</code> – Check your current selected character.</li>
+                        <li><code>/wiki</code> – Open the in-game wiki book and guide pages.</li>
+                        <li><code>/needairfalse</code> / <code>/needairtrue</code> – Toggle infinite underwater breathing (disabled by default).</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h4>🔥 Drying & Land Movement</h4>
+                    <ul style="padding-left: 18px; margin: 8px 0 0 0; line-height: 1.8; font-size: 0.92rem; color: var(--text-muted);">
+                        <li><strong>Campfire:</strong> Dry off automatically when standing within a 3-block radius.</li>
+                        <li><strong>Towel:</strong> Hold right-click for 5 seconds to dry and return to human form.</li>
+                        <li><strong>Crawling & Posing:</strong> Crawl smoothly on land while transformed, and right-click on any block to pose.</li>
+                        <li><strong>Moon Phase:</strong> Right-click a bed to check the current moon phase.</li>
+                    </ul>
+                </div>
             </div>
         </section>
 
@@ -99,27 +132,75 @@
             <div class="item-grid">
                 <div class="item-card">
                     <h4>💍 Moon Ring</h4>
-                    <p>Craft: 5 Iron Ingots + 1 Moon Crystal.</p>
+                    <p>Grants Duplication, Cat Transformation, Hydrokinesis, Item Pulling, and door opening on Mako Map. Craft: 5 Iron Ingots + 1 Moon Crystal.</p>
                 </div>
                 <div class="item-card">
                     <h4>🔱 Moon Trident</h4>
-                    <p>Combine: Trident + Moon Crystal.</p>
+                    <p>Fires energy beams and detects mermaids. Recipe 1: Trident + Moon Crystal. Recipe 2: 2 Trident Fragments + Trident + Moon Crystal.</p>
+                </div>
+                <div class="item-card">
+                    <h4>🧩 Trident Fragment</h4>
+                    <p>Ancient artifact used to forge the Moon Trident. Available in Creative Mode.</p>
+                </div>
+                <div class="item-card">
+                    <h4>📿 Jiao Long Bracelet</h4>
+                    <p>A decorative ancient bracelet from Mako lore. No crafting recipe.</p>
+                </div>
+                <div class="item-card">
+                    <h4>🧺 Towel</h4>
+                    <p>Hold right-click for 5 seconds to dry off and return to human form. Craft: 3 Wool Blocks (any color).</p>
+                </div>
+                <div class="item-card">
+                    <h4>💎 Moon Crystal & Ore</h4>
+                    <p>Found inside the Moon Pool, very hard to mine. Drops Moon Crystal. Hold the Moon Crystal to unlock the Merman Chamber.</p>
+                </div>
+                <div class="item-card">
+                    <h4>📿 Moon Crystal Necklace</h4>
+                    <p>Wearable amulet. Craft: 7 Ropes + 1 Moon Crystal.</p>
+                </div>
+                <div class="item-card">
+                    <h4>🍹 Mermaid Drinks</h4>
+                    <p>Drinks that turn you into a mermaid after 10s: Juice (Bottle + Apple + Carrot), Smoothie (Bottle + Sweet Berries), and Coconut Smoothie.</p>
                 </div>
                 <div class="item-card">
                     <h4>🧂 Seahorse Powder</h4>
-                    <p>Used to cure Mermaid Colds and illnesses.</p>
+                    <p>Cures the Mermaid Cold (Mako characters; effect does not affect Mimmi).</p>
                 </div>
                 <div class="item-card">
-                    <h4>🍹 Coconut Smoothie</h4>
-                    <p>Drink to temporarily transform into a mermaid for 10 seconds.</p>
+                    <h4>🐚 Seashell & Bracelet</h4>
+                    <p>Seashells are found by brushing Suspicious Sand. Seashell Bracelet: Craft with 4 Seashells + 4 Ropes.</p>
+                </div>
+                <div class="item-card">
+                    <h4>🧵 Rope</h4>
+                    <p>Essential crafting material made from ocean hemp and fiber. Craft: 4 Strings.</p>
+                </div>
+                <div class="item-card">
+                    <h4>❄️ Arctic Items</h4>
+                    <p>Arctic Sea Lavender, Foul Smelling Oysters, Dried Plankton of the Baltic Sea, and Arctic Marshmallow (Craft with 3 arctic items + Water Bucket).</p>
                 </div>
                 <div class="item-card">
                     <h4>🐬 Glass Dolphin</h4>
-                    <p>Craft: 4 Blue Stained Glass + 3 Cyan Stained Glass.</p>
+                    <p>Decorative glass dolphin. Craft: 4 Blue + 3 Cyan Stained Glass. Breaking it yields a Broken Glass Dolphin.</p>
+                </div>
+                <div class="item-card">
+                    <h4>🍮 Jelly Block</h4>
+                    <p>Bouncy gelatinous block created using Bella's water-to-jelly ability.</p>
+                </div>
+                <div class="item-card">
+                    <h4>🌊 Moon Water & Bucket</h4>
+                    <p>If Cam touches Moon Water, he gains speed swimming. Scoop up with an empty bucket to obtain a Moon Water Bucket.</p>
                 </div>
                 <div class="item-card">
                     <h4>🚤 Speed Boat</h4>
-                    <p>Fast ocean vessel forged from reinforced iron.</p>
+                    <p>High-speed water vessel crafted like a standard boat, but reinforced with Iron.</p>
+                </div>
+                <div class="item-card">
+                    <h4>📦 Intro Block</h4>
+                    <p>Plays the iconic H2O TV series intro song in-game.</p>
+                </div>
+                <div class="item-card">
+                    <h4>☕ Ocean Café Menu</h4>
+                    <p>Right-click the menu to trade unique items with David, Cam, Carly, and Evie.</p>
                 </div>
             </div>
         </section>
@@ -133,7 +214,7 @@
             
             <details>
                 <summary>What Minecraft version is this for?</summary>
-                <p>The mod is currently built for <strong>Minecraft 1.21.8 (NeoForge)</strong>. We update to newer versions as they are released.</p>
+                <p>The mod is currently built for <strong>Minecraft 1.21 (NeoForge & Fabric)</strong>. We update to newer versions as they are released.</p>
             </details>
 
             <details>
@@ -143,12 +224,12 @@
 
             <details>
                 <summary>Will there be a Fabric version?</summary>
-                <p>No, there are currently no plans for an official Fabric port.</p>
+                <p>Yes! A Fabric port is now available alongside NeoForge for Minecraft 1.21.</p>
             </details>
 
             <details>
                 <summary>How do I download and install?</summary>
-                <p>1. Get the <code>.jar</code> file from our <a href="downloads.html" style="color:var(--moon-glow); text-decoration:underline;">Downloads Page</a>.<br>2. Install <strong>NeoForge</strong> for 1.21.8.<br>3. Drag the downloaded jar file into your <code>.minecraft/mods</code> folder.</p>
+                <p>1. Get the <code>.jar</code> file from our <a href="downloads.html" style="color:var(--moon-glow); text-decoration:underline;">Downloads Page</a>.<br>2. Install <strong>NeoForge</strong> or <strong>Fabric</strong> for 1.21.<br>3. Drag the downloaded jar file into your <code>.minecraft/mods</code> folder.</p>
             </details>
 
             <details>
